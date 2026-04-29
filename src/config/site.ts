@@ -1,9 +1,9 @@
 export const SITE = {
-  name: "senLocAuto",
+  name: "Diaw Bichri Auto",
   tagline: "Votre partenaire automobile au Sénégal",
-  whatsapp: "221771934674", // format international sans +
-  phoneDisplay: "+221 77 193 46 74",
-  email: "contact@senlocauto.sn",
+  whatsapp: "221785004145", // format international sans +
+  phoneDisplay: "+221 78 500 41 45",
+  email: "diawsouley912@gmail.com",
   address: "VDN, Dakar, Sénégal",
   mapsQuery: "VDN+Dakar+Senegal",
 };

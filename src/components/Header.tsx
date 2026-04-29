@@ -34,9 +34,9 @@ const Header = () => {
     >
       <div className="container flex items-center justify-between h-16 md:h-20">
         <Link to="/" className="flex items-center gap-2 text-primary-foreground">
-          <span className="w-9 h-9 rounded-lg bg-gradient-gold flex items-center justify-center font-display font-bold text-primary">S</span>
+          <span className="w-9 h-9 rounded-lg bg-gradient-gold flex items-center justify-center font-display font-bold text-primary">DBA</span>
           <span className="font-display text-lg md:text-xl font-bold tracking-wide">
-            sen<span className="text-gold">Loc</span>Auto
+            Diaw<span className="text-gold">Bichri</span>Auto
           </span>
         </Link>
 

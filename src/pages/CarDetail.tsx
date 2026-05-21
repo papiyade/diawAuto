@@ -71,7 +71,7 @@ const CarDetail = () => {
                 {specs.map(({ icon: Icon, label, value }) => (
                   <div key={label} className="bg-card border border-border rounded-lg p-3">
                     <div className="flex items-center gap-1.5 text-xs text-muted-foreground mb-1">
-                      <Icon className="w-3.5 h-3.5 text-gold" />{label}
+                      <Icon className="w-3.5 h-3.5 text-accent" />{label}
                     </div>
                     <div className="font-semibold capitalize text-sm">{value}</div>
                   </div>

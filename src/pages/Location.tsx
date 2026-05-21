@@ -10,7 +10,7 @@ const Location = () => {
     <>
       <section className="bg-gradient-dark text-primary-foreground pt-32 pb-16">
         <div className="container">
-          <span className="text-gold text-sm font-semibold uppercase tracking-wider">Location</span>
+          <span className="text-accent text-sm font-semibold uppercase tracking-wider">Location</span>
           <h1 className="font-display text-3xl md:text-5xl font-bold mt-2 mb-3">Louez la voiture qu'il vous faut</h1>
           <p className="text-primary-foreground/75 max-w-2xl">
             Courte ou longue durée, avec ou sans chauffeur. Réservation simple et rapide via WhatsApp.

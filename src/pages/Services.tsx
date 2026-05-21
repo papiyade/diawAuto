@@ -33,7 +33,7 @@ const Services = () => (
   <>
     <section className="bg-gradient-dark text-primary-foreground pt-32 pb-16">
       <div className="container">
-        <span className="text-gold text-sm font-semibold uppercase tracking-wider">Services</span>
+        <span className="text-accent text-sm font-semibold uppercase tracking-wider">Services</span>
         <h1 className="font-display text-3xl md:text-5xl font-bold mt-2 mb-3">Une offre complète pour vos projets auto</h1>
         <p className="text-primary-foreground/75 max-w-2xl">
           De l'achat à l'entretien, nous vous accompagnons à chaque étape avec un service premium.

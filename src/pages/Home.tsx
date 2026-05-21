@@ -75,7 +75,7 @@ const Home = () => {
       <section className="bg-secondary py-20">
         <div className="container">
           <div className="text-center mb-12">
-            <span className="text-gold text-sm font-semibold uppercase tracking-wider">Pourquoi nous choisir</span>
+            <span className="text-accent text-sm font-semibold uppercase tracking-wider">Pourquoi nous choisir</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold mt-2">Une expérience d'achat unique</h2>
           </div>
           <div className="grid gap-6 md:grid-cols-3">
@@ -100,7 +100,7 @@ const Home = () => {
       <section className="container py-20">
         <div className="flex items-end justify-between mb-10 flex-wrap gap-4">
           <div>
-            <span className="text-gold text-sm font-semibold uppercase tracking-wider">À la vente</span>
+            <span className="text-accent text-sm font-semibold uppercase tracking-wider">À la vente</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold mt-2">Notre catalogue</h2>
           </div>
         </div>
@@ -113,7 +113,7 @@ const Home = () => {
       <section className="bg-primary text-primary-foreground py-20">
         <div className="container">
           <div className="text-center mb-12">
-            <span className="text-gold text-sm font-semibold uppercase tracking-wider">Nos services</span>
+            <span className="text-accent text-sm font-semibold uppercase tracking-wider">Nos services</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold mt-2">Tout ce dont vous avez besoin</h2>
           </div>
           <div className="grid gap-6 md:grid-cols-3">

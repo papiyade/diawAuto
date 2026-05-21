@@ -19,7 +19,7 @@ const Contact = () => {
     <>
       <section className="bg-gradient-dark text-primary-foreground pt-32 pb-16">
         <div className="container">
-          <span className="text-gold text-sm font-semibold uppercase tracking-wider">Contact</span>
+          <span className="text-accent text-sm font-semibold uppercase tracking-wider">Contact</span>
           <h1 className="font-display text-3xl md:text-5xl font-bold mt-2">Parlons de votre projet</h1>
           <p className="text-primary-foreground/75 mt-2 max-w-xl">Notre équipe est disponible pour répondre à toutes vos questions.</p>
         </div>
